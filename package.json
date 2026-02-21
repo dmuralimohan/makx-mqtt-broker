@@ -1,0 +1,15 @@
+{
+  "name": "makx-mqtt-broker",
+  "version": "1.0.0",
+  "description": "Lightweight MQTT broker for MakX motor control testing",
+  "main": "broker.js",
+  "scripts": {
+    "start": "node broker.js"
+  },
+  "author": "Muralimohan D",
+  "license": "ISC",
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "ws": "^8.16.0"
+  }
+}
